@@ -537,6 +537,8 @@ If Precedent helps your research or product, please cite it. GitHub's **"Cite th
 
 **Muhammad Burhan Mujahid**: [burhanmujahid552@gmail.com](mailto:burhanmujahid552@gmail.com) · [@burhan-mujahid](https://github.com/burhan-mujahid)
 
+**Putting AI agents into production?** I build and audit production AI systems at [Min15x](https://min15x.com). Start with the free [25-point AI Production Checklist](https://burhan-mujahid.tinypages.co/free-ai-production-checklist): tests, cost, reliability, monitoring and security for RAG pipelines, chatbots and agents.
+
 Questions and ideas: [Discussions](https://github.com/burhan-mujahid/precedent/discussions). Bugs: [Issues](https://github.com/burhan-mujahid/precedent/issues). Security reports: [privately](SECURITY.md), please.
 
 ## 📄 License
