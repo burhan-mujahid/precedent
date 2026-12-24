@@ -14,6 +14,8 @@
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-yellow"></a>
 </p>
 
+<p align="center">By <a href="https://min15x.com"><b>min15x</b></a> · Built by Muhammad Burhan Mujahid</p>
+
 <p align="center">
   <a href="https://burhan-mujahid.github.io/precedent/"><b>Website</b></a> ·
   <a href="#-quick-start">Quick start</a> ·
@@ -537,7 +539,7 @@ If Precedent helps your research or product, please cite it. GitHub's **"Cite th
 
 **Muhammad Burhan Mujahid**: [burhanmujahid552@gmail.com](mailto:burhanmujahid552@gmail.com) · [@burhan-mujahid](https://github.com/burhan-mujahid)
 
-**Putting AI agents into production?** I build and audit production AI systems at [Min15x](https://min15x.com). Start with the free [25-point AI Production Checklist](https://burhan-mujahid.tinypages.co/free-ai-production-checklist): tests, cost, reliability, monitoring and security for RAG pipelines, chatbots and agents.
+**Putting AI agents into production?** I build and audit production AI systems at [min15x](https://min15x.com). Start with the free [25-point AI Production Checklist](https://burhan-mujahid.tinypages.co/free-ai-production-checklist): tests, cost, reliability, monitoring and security for RAG pipelines, chatbots and agents.
 
 Questions and ideas: [Discussions](https://github.com/burhan-mujahid/precedent/discussions). Bugs: [Issues](https://github.com/burhan-mujahid/precedent/issues). Security reports: [privately](SECURITY.md), please.
 

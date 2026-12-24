@@ -34,6 +34,7 @@ classifiers = [
 dependencies = ["PyYAML>=6.0"]
 
 [project.urls]
+"Made by min15x" = "https://min15x.com"
 Homepage = "https://github.com/burhan-mujahid/precedent"
 Documentation = "https://github.com/burhan-mujahid/precedent#readme"
 Changelog = "https://github.com/burhan-mujahid/precedent/blob/main/CHANGELOG.md"
